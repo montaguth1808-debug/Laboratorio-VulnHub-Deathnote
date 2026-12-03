@@ -42,6 +42,7 @@ Estas permiten recuperar el estado guardado de las máquinas si ocurre algún pr
 
 Las capturas de instalación, configuración de red, conectividad e instantáneas están disponibles en la carpeta [evidencias](evidencias/).
 
+video: https://youtu.be/HeU8lZM2aq8
 ## Conclusión
 
 Se completó la configuración del laboratorio con Kali Linux y Deathnote en una red aislada. Se verificó la conectividad y se crearon instantáneas de las máquinas virtuales.
